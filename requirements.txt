@@ -1,0 +1,14 @@
+# OGG to MP3 Converter - Requirements
+#
+# This application uses only Python standard library modules.
+# tkinter is included with Python on most systems.
+#
+# External Dependencies (not Python packages):
+# - ffmpeg: Required for audio conversion
+#   Install via:
+#   - macOS: brew install ffmpeg
+#   - Ubuntu/Debian: sudo apt install ffmpeg
+#   - Windows: Download from https://ffmpeg.org/download.html
+
+# Development dependencies for building macOS app
+py2app>=0.28.0
